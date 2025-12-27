@@ -255,7 +255,3 @@ DevOps 专家，专注于 CI/CD、基础设施即代码和部署自动化。用�
 
 
 
-扫码添加交流：
-
-![](https://fastly.jsdelivr.net/gh/bucketio/img0@main/2025/12/27/1766833288481-0a82638a-2d8c-4c61-91bc-69d1a1497846.jpg)
-
